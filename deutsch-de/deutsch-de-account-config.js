@@ -1,0 +1,1 @@
+window.FoxoraDEConfig = {"url":"https://npbiccwpyetefnlmjihd.supabase.co","key":"sb_publishable_b3PsFQ0rO-lYqbbr05e2Qg_-sGGgjSp"};
